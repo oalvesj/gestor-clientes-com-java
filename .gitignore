@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# VSCode / IDE
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+
+# Sistema
+.DS_Store
+Thumbs.db
